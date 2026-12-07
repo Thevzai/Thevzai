@@ -10,5 +10,5 @@ I'm after quality over noise, and I'd rather ship one thing properly than announ
 
 | | |
 |---|---|
-| **01 / GAME**<br>**[Al Sat](https://github.com/TheRealAlperN/al-sat-showcase)**<br>An offline mobile car-dealer simulation and RPG, in development. | **02 / MEMORY**<br>**A personal second brain**<br>Obsidian and Claude Code, so context survives between sessions. Built on Avenox's open-source [Beyin](https://github.com/avenoxai/avenoxbeyin). |
+| **01 / GAME**<br>**[Al Sat](https://github.com/Thevzai/al-sat-showcase)**<br>An offline mobile car-dealer simulation and RPG, in development. | **02 / MEMORY**<br>**A personal second brain**<br>Obsidian and Claude Code, so context survives between sessions. Built on Avenox's open-source [Beyin](https://github.com/avenoxai/avenoxbeyin). |
 | **03 / HANDS**<br>**Akıl**<br>A local agent layer that does computer work for me: files, installs, small tools. In development, private. | |
