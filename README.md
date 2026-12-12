@@ -8,9 +8,25 @@
 
 <p align="center">I'm <strong>Alp</strong>. I test AI agents and share what I find on <strong>Thevz</strong>.</p>
 
-<p align="center">
-  <a href="https://thevzai.github.io/Arena/"><img width="23%" src="arena-tile.png" alt="Arena · Model tests"></a>
-  <a href="https://github.com/Thevzai/glass-widget-bar"><img width="23%" src="glass-tile.png" alt="Glass Widget Bar · Windows"></a>
-  <a href="https://github.com/Thevzai/al-sat-showcase"><img width="23%" src="cars-tile.png" alt="Al Sat · Mobile RPG"></a>
-  <a href="https://github.com/Thevzai/Arena/tree/main/paralel-render-2026-12-10"><img width="23%" src="render-time.png" alt="Arena render test · 33% less time for two scenes, 308s serial vs 206s parallel with separate temp folders and shared lock disabled"></a>
-</p>
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+<a href="https://thevzai.github.io/Arena/"><img width="132" src="arena-tile.png" alt="Arena · Model tests"></a>
+<p><strong><a href="https://thevzai.github.io/Arena/">Arena</a></strong></p>
+<p>Compare AI models on the same tasks from my videos.</p>
+<a href="https://thevzai.github.io/Arena/">Explore the tests →</a>
+</td>
+<td width="34%" valign="top" align="center">
+<a href="https://github.com/Thevzai/glass-widget-bar"><img width="132" src="glass-tile.png" alt="Glass Widget Bar · Windows"></a>
+<p><strong><a href="https://github.com/Thevzai/glass-widget-bar">Glass Widget Bar</a></strong></p>
+<p>Keep music, notes and a calendar in one Windows bar.</p>
+<a href="https://github.com/Thevzai/glass-widget-bar#install">Installation guide →</a>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="https://github.com/Thevzai/al-sat-showcase"><img width="132" src="cars-tile.png" alt="Al Sat · Mobile RPG"></a>
+<p><strong><a href="https://github.com/Thevzai/al-sat-showcase">Al Sat</a></strong></p>
+<p>Run a used car dealership in a mobile RPG set in Türkiye.</p>
+<a href="https://github.com/Thevzai/al-sat-showcase/tree/main/docs/screenshots">View screenshots →</a>
+</td>
+</tr>
+</table>
