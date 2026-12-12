@@ -1,36 +1,23 @@
+<img src="alp-wave.png" width="100%" alt="Alp · Building with AI. Quality over noise.">
+
 <p align="center">
-  <img src="alp-wave.png" width="100%" alt="Alp · Building with AI. Quality over noise.">
+  <strong><a href="https://github.com/Thevzai/Arena">Arena</a></strong> &nbsp; · &nbsp;
+  <a href="https://www.youtube.com/@Thevzai">YouTube</a> &nbsp; · &nbsp;
+  <a href="https://x.com/Thevzai">X</a>
 </p>
 
-I'm **Alp**, the person behind [Thevz](https://www.youtube.com/@Thevzai). I make videos in Turkish about working with AI agents.
+I'm **Alp**, the person behind **Thevz**. I make videos in Turkish about working with AI agents. When an agent says it watched a video, how do you check?
 
-I spend a lot of time on the parts you rarely see in a demo. How much did I have to fix by hand? Would I use the same tool for my next video?
+## [Arena](https://github.com/Thevzai/Arena) · Behind the cut
 
-## Start here
+I hid 11 changes in 15 minutes of space station footage, including a whisper and a mirrored shot. Can you find them before you check the timestamps?
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<sub>01 &nbsp; / &nbsp; AI TESTS</sub><br>
-<strong><a href="https://github.com/Thevzai/Arena">Arena</a></strong><br>
-The prompts, raw outputs and scores behind my videos.
-</td>
-<td width="50%" valign="top">
-<sub>02 &nbsp; / &nbsp; DESKTOP</sub><br>
-<strong><a href="https://github.com/Thevzai/glass-widget-bar">Glass Widget Bar</a></strong><br>
-A clock, calendar and music player in one glass bar for Windows.
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<sub>03 &nbsp; / &nbsp; GAME</sub><br>
-<strong><a href="https://github.com/Thevzai/al-sat-showcase">Al Sat</a></strong><br>
-A mobile RPG about buying and selling used cars in Türkiye.
-</td>
-<td width="50%" valign="top">
-<sub>04 &nbsp; / &nbsp; WORKSPACE</sub><br>
-<strong>Beyin &amp; Akıl</strong><br>
-I keep decisions in <a href="https://github.com/avenoxai/avenoxbeyin">Beyin</a> and use Akıl as my private workspace.
-</td>
-</tr>
-</table>
+**[Try the test](https://github.com/Thevzai/Arena/blob/main/astra-calisma/test4-video/video.mp4)** &nbsp; · &nbsp; [Check the answer key](https://github.com/Thevzai/Arena/blob/main/gpt63-vs-opus55/anahtar/test4-video-anahtar.md) &nbsp; · &nbsp; [See what the model found →](https://github.com/Thevzai/Arena/blob/main/astra-calisma/test4-video/cevaplar.md)
+
+## Off camera
+
+**[Glass Widget Bar](https://github.com/Thevzai/glass-widget-bar)** &nbsp; / &nbsp; A clock, calendar and music player that share one strip of my Windows desktop.
+
+**[Al Sat](https://github.com/Thevzai/al-sat-showcase)** &nbsp; / &nbsp; A mobile RPG about negotiating your way through Türkiye’s used car market.
+
+**[Beyin](https://github.com/avenoxai/avenoxbeyin) & Akıl** &nbsp; / &nbsp; I keep my decisions in Beyin and work on them in Akıl, my private workspace.
