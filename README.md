@@ -1,17 +1,36 @@
-[![Thevz Arena — AI experiments and results](arena.png)](https://github.com/Thevzai/Arena)
+<p align="center">
+  <img src="alp-thevz.png" width="100%" alt="Alp · Thevz">
+</p>
 
-I'm **Alp**. I test AI agents on the work that goes into my [YouTube videos](https://www.youtube.com/@Thevzai). I publish the prompts, outputs and scoring notes in **[Arena](https://github.com/Thevzai/Arena)**.
+I'm **Alp**, the person behind [Thevz](https://www.youtube.com/@Thevzai). I make videos in Turkish about working with AI agents.
 
-### Inside Arena
+I spend a lot of time on the parts you rarely see in a demo. How much did I have to fix by hand? Would I use the same tool for my next video?
 
-[Can an AI spot 11 hidden changes in a 15-minute video?](https://github.com/Thevzai/Arena/tree/main/astra-calisma/test4-video)<br>I slipped in a whisper, a mirrored shot and nine other changes. Astra caught all 11.
+## Start here
 
-[Does rendering two scenes at once save time?](https://github.com/Thevzai/Arena/tree/main/paralel-render-2026-12-10)<br>Rendering the scenes one after the other took 308 seconds. Running both together took 303. Giving each render its own temp folder and disabling the shared lock brought it down to **206 seconds**.
-
-[Bioluminescence](https://github.com/Thevzai/Arena/tree/main/biyoluminesans)<br>The jellyfish on this page come from an interactive Three.js scene. Open it offline and click to send a wave of light through the water.
-
-### Other projects
-
-**[Glass Widget Bar](https://github.com/Thevzai/glass-widget-bar)** · A frosted glass clock, calendar and music player for Windows, available in 28 languages.
-
-**[Al Sat](https://github.com/Thevzai/al-sat-showcase)** · A mobile RPG about running a used car dealership in Türkiye. Built in Godot.
+<table>
+<tr>
+<td width="50%" valign="top">
+<sub>01 &nbsp; / &nbsp; AI TESTS</sub><br>
+<strong><a href="https://github.com/Thevzai/Arena">Arena</a></strong><br>
+The prompts, raw outputs and scores behind my videos.
+</td>
+<td width="50%" valign="top">
+<sub>02 &nbsp; / &nbsp; DESKTOP</sub><br>
+<strong><a href="https://github.com/Thevzai/glass-widget-bar">Glass Widget Bar</a></strong><br>
+A clock, calendar and music player in one glass bar for Windows.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<sub>03 &nbsp; / &nbsp; GAME</sub><br>
+<strong><a href="https://github.com/Thevzai/al-sat-showcase">Al Sat</a></strong><br>
+A mobile RPG about buying and selling used cars in Türkiye.
+</td>
+<td width="50%" valign="top">
+<sub>04 &nbsp; / &nbsp; WORKSPACE</sub><br>
+<strong>Beyin &amp; Akıl</strong><br>
+I keep decisions in <a href="https://github.com/avenoxai/avenoxbeyin">Beyin</a> and use Akıl as my private workspace.
+</td>
+</tr>
+</table>
