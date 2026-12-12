@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="alp-thevz.png" width="100%" alt="Alp · Thevz">
+  <img src="alp-wave.png" width="100%" alt="Alp · Building with AI. Quality over noise.">
 </p>
 
 I'm **Alp**, the person behind [Thevz](https://www.youtube.com/@Thevzai). I make videos in Turkish about working with AI agents.
