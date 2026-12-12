@@ -1,14 +1,17 @@
-<p align="center">
-  <img src="banner.png" alt="ALP. Building with AI. Quality over noise." width="100%">
-</p>
+[![Thevz Arena — AI experiments and results](arena.png)](https://github.com/Thevzai/Arena)
 
-I'm **Alp**. I build with AI every day: a mobile game, and the systems around it that keep the work fast and honest — memory, tools, and a pair of hands for my computer.
+I'm **Alp**. I test AI agents on the work that goes into my [YouTube videos](https://www.youtube.com/@Thevzai). I publish the prompts, outputs and scoring notes in **[Arena](https://github.com/Thevzai/Arena)**.
 
-I'm after quality over noise, and I'd rather ship one thing properly than announce ten.
+### Inside Arena
 
-## Start here
+[Can an AI spot 11 hidden changes in a 15-minute video?](https://github.com/Thevzai/Arena/tree/main/astra-calisma/test4-video)<br>I slipped in a whisper, a mirrored shot and nine other changes. Astra caught all 11.
 
-| | |
-|---|---|
-| **01 / GAME**<br>**[Al Sat](https://github.com/Thevzai/al-sat-showcase)**<br>An offline mobile car-dealer simulation and RPG, in development. | **02 / MEMORY**<br>**A personal second brain**<br>Obsidian and Claude Code, so context survives between sessions. Built on Avenox's open-source [Beyin](https://github.com/avenoxai/avenoxbeyin). |
-| **03 / HANDS**<br>**Akıl**<br>A local agent layer that does computer work for me: files, installs, small tools. In development, private. | |
+[Does rendering two scenes at once save time?](https://github.com/Thevzai/Arena/tree/main/paralel-render-2026-12-10)<br>Rendering the scenes one after the other took 308 seconds. Running both together took 303. Giving each render its own temp folder and disabling the shared lock brought it down to **206 seconds**.
+
+[Bioluminescence](https://github.com/Thevzai/Arena/tree/main/biyoluminesans)<br>The jellyfish on this page come from an interactive Three.js scene. Open it offline and click to send a wave of light through the water.
+
+### Other projects
+
+**[Glass Widget Bar](https://github.com/Thevzai/glass-widget-bar)** · A frosted glass clock, calendar and music player for Windows, available in 28 languages.
+
+**[Al Sat](https://github.com/Thevzai/al-sat-showcase)** · A mobile RPG about running a used car dealership in Türkiye. Built in Godot.
